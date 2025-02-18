@@ -26,7 +26,7 @@ In this circuit:
 
 ## Truth Table
 
-| A | S1 (Output) |
+| A | S_NOT (Output) |
 |:-:|:-----------:|
 | 0 |      1      |
 | 1 |      0      |
