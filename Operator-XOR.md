@@ -26,7 +26,7 @@ In this circuit:
 
 ## Truth Table
 
-| A | B | S1 (Output) |
+| A | B | S_XOR (Output) |
 |:-:|:-:|:-----------:|
 | 0 | 0 |      0      |
 | 0 | 1 |      1      |
